@@ -1,0 +1,57 @@
+# ===============================
+# UNIVERSAL .gitignore – MORGANIC RESEARCH
+# ===============================
+
+# Arquivos temporários de sistemas operacionais
+# ---------------------------------------------
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Arquivos temporários de editores e softwares de texto
+# -----------------------------------------------------
+# LibreOffice / OpenOffice
+~$*
+*.bak
+*.tmp
+
+# Word / Office
+~$*.docx
+~$*.doc
+~$*.xlsx
+~$*.pptx
+
+# Markdown / PDFs
+# Não ignoramos, porque são os principais artefatos do trabalho
+# Mas ignoramos backups ou exportações automáticas temporárias
+*~ 
+*.log
+
+# Imagens temporárias ou exportações de teste
+# --------------------------------------------
+*.tmp.png
+*.temp.jpg
+*.bak.png
+
+# Arquivos de compilação / código
+# --------------------------------
+# Caso você faça scripts ou códigos, ignorar saídas temporárias
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.out
+*.class
+*.o
+
+# Pastas de cache gerais
+# ----------------------
+.cache/
+tmp/
+temp/
